@@ -1,0 +1,18 @@
+{
+  "session_id": "20261202_111007_167605",
+  "started_at": "2026-12-02T11:10:07",
+  "user_name": "Mars",
+  "facts": {
+    "name": "Mars"
+  },
+  "turns": [
+    {
+      "timestamp": "2026-12-02T11:10:35",
+      "raw_input": "my name is marga",
+      "corrected_input": "my name is mars",
+      "detected_mood": null,
+      "intent_or_mode": "memory:name",
+      "koko_reply": "Nice to meet you, Mars! I'll remember your name."
+    }
+  ]
+}

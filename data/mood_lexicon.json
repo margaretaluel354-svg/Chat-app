@@ -1,0 +1,144 @@
+{
+  "negations": [
+    "not",
+    "never",
+    "no",
+    "don't",
+    "dont",
+    "isn't",
+    "isnt",
+    "can't",
+    "cant",
+    "hardly",
+    "barely"
+  ],
+  "moods": {
+    "happy": {
+      "keywords": {
+        "happy": 2,
+        "excited": 2,
+        "awesome": 2,
+        "great": 2,
+        "amazing": 2,
+        "wonderful": 2,
+        "glad": 2,
+        "proud": 2,
+        "yay": 2,
+        "fun": 1,
+        "love": 1,
+        "enjoy": 1,
+        "good": 1,
+        "nice": 1,
+        "celebrate": 2
+      },
+      "openers": [
+        "Love that energy!",
+        "That sounds awesome!",
+        "I'm cheering for you!"
+      ],
+      "replies": [
+        "That's wonderful to hear! Keep riding that positive momentum!",
+        "Yay — it's great when things go your way! Want to celebrate or share more?",
+        "Love that upbeat energy! What made today go so well?"
+      ]
+    },
+    "stressed": {
+      "keywords": {
+        "stressed": 2,
+        "overwhelmed": 2,
+        "anxious": 2,
+        "worried": 2,
+        "nervous": 2,
+        "panic": 2,
+        "panicking": 2,
+        "frustrated": 2,
+        "deadline": 2,
+        "cramming": 2,
+        "hard": 1,
+        "difficult": 1,
+        "stuck": 1,
+        "rush": 1,
+        "rushed": 1
+      },
+      "openers": [
+        "Take a deep breath — one step at a time.",
+        "I hear you, that sounds like a lot on your plate."
+      ],
+      "replies": [
+        "Take a slow breath — you don't have to solve everything at once. What is the tiniest next step?",
+        "Deadline pressure can feel heavy, but breaking the task into 10-minute chunks really helps.",
+        "I'm right here with you. Step away for two minutes of water and fresh air if your brain feels overloaded."
+      ]
+    },
+    "sad": {
+      "keywords": {
+        "sad": 2,
+        "down": 2,
+        "lonely": 2,
+        "upset": 2,
+        "disappointed": 2,
+        "unhappy": 2,
+        "crying": 2,
+        "hurt": 2,
+        "miserable": 2,
+        "bad": 1,
+        "miss": 1,
+        "sorry": 1
+      },
+      "openers": [
+        "I'm sorry you're feeling that way.",
+        "Sending you a warm virtual hug."
+      ],
+      "replies": [
+        "I'm really sorry things feel heavy right now. Want to talk about what's on your mind?",
+        "Rough days happen to everyone — be gentle with yourself today.",
+        "I'm here to listen whenever you want to vent or just take your mind off things."
+      ]
+    },
+    "tired": {
+      "keywords": {
+        "tired": 2,
+        "exhausted": 2,
+        "sleepy": 2,
+        "drained": 2,
+        "fatigued": 2,
+        "burnout": 2,
+        "yawn": 2,
+        "sleep": 1,
+        "nap": 1,
+        "late": 1
+      },
+      "openers": [
+        "Sounds like your battery is running low.",
+        "Rest is productive too!"
+      ],
+      "replies": [
+        "It sounds like you could really use a proper rest or a quick stretch break.",
+        "Even the sharpest coder slows down without sleep — grab some water and let yourself recharge!",
+        "Take it easy tonight if you can. Tomorrow's brain will thank you for resting now."
+      ]
+    },
+    "curious": {
+      "keywords": {
+        "curious": 2,
+        "wonder": 2,
+        "wondering": 2,
+        "explain": 2,
+        "interesting": 2,
+        "discover": 2,
+        "why": 1,
+        "how": 1,
+        "learn": 1,
+        "question": 1
+      },
+      "openers": [
+        "Ooh, great question!",
+        "I love your curiosity!"
+      ],
+      "replies": [
+        "That's an intriguing thought! Curious questions are how the best ideas start.",
+        "Ooh, I like where your curiosity is heading — let's explore that idea!"
+      ]
+    }
+  }
+}

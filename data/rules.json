@@ -1,0 +1,161 @@
+{
+  "rules": [
+    {
+      "id": "greeting",
+      "priority": 100,
+      "match_type": "keyword",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "howdy"
+      ],
+      "responses": [
+        "Hey there! I'm Koko. How is your day going?",
+        "Hi! Koko here — ready to chat whenever you are.",
+        "Hello! Good to see you. What's on your mind today?"
+      ]
+    },
+    {
+      "id": "identity",
+      "priority": 95,
+      "match_type": "keyword",
+      "patterns": [
+        "who are you",
+        "what are you",
+        "your name",
+        "tell me about yourself"
+      ],
+      "responses": [
+        "I'm Koko, your CS 212 Python chat companion! Right now I run on rule-based matching, and more features are on the way.",
+        "My name is Koko — a friendly CLI chatbot built in Python for CS 212."
+      ]
+    },
+    {
+      "id": "wellbeing",
+      "priority": 90,
+      "match_type": "keyword",
+      "patterns": [
+        "how are you",
+        "how's it going",
+        "how is it going",
+        "how are things"
+      ],
+      "responses": [
+        "I'm doing great and running smoothly! How are you feeling today?",
+        "All systems are happy here! How's everything going on your end?"
+      ]
+    },
+    {
+      "id": "capabilities",
+      "priority": 85,
+      "match_type": "keyword",
+      "patterns": [
+        "what can you do",
+        "your features",
+        "commands",
+        "help me"
+      ],
+      "responses": [
+        "Right now I can chat using pattern rules and built-in commands like /help and /quit. Type /help anytime!",
+        "I'm Koko v1 (Rule-Based Responder)! You can greet me, ask about CS 212 or Python, or type /help to see commands."
+      ]
+    },
+    {
+      "id": "feeling_stressed",
+      "priority": 82,
+      "match_type": "regex",
+      "patterns": [
+        "\\b(?:i feel|i am|i'm)\\s+(?:tired|stressed|overwhelmed|stuck|exhausted)\\b"
+      ],
+      "responses": [
+        "That sounds tough — take a short breather! Break the problem into one tiny step at a time.",
+        "Hang in there! Even small progress counts. Want to talk through what you're working on?"
+      ]
+    },
+    {
+      "id": "study_project",
+      "priority": 80,
+      "match_type": "keyword",
+      "patterns": [
+        "cs212",
+        "cs 212",
+        "homework",
+        "assignment",
+        "study",
+        "studying",
+        "exam",
+        "project"
+      ],
+      "responses": [
+        "CS 212 projects go much smoother one spec and test at a time — you've got this!",
+        "Steady study wins the race. Focus on one small milestone, test it, and build from there."
+      ]
+    },
+    {
+      "id": "python_talk",
+      "priority": 75,
+      "match_type": "keyword",
+      "patterns": [
+        "python",
+        "coding",
+        "programming",
+        "debug",
+        "bug"
+      ],
+      "responses": [
+        "Python is awesome for clean, readable prototypes — especially when paired with small unit tests!",
+        "Debugging tip: isolate the smallest input that reproduces the bug, and half the mystery disappears."
+      ]
+    },
+    {
+      "id": "joke",
+      "priority": 70,
+      "match_type": "keyword",
+      "patterns": [
+        "joke",
+        "funny",
+        "make me laugh"
+      ],
+      "responses": [
+        "Why do Python programmers prefer dark mode? Because light attracts bugs!",
+        "There are 10 kinds of people in the world: those who understand binary, and those who don't."
+      ]
+    },
+    {
+      "id": "thanks",
+      "priority": 65,
+      "match_type": "keyword",
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thx",
+        "appreciate it"
+      ],
+      "responses": [
+        "You're very welcome!",
+        "Anytime! Happy to help."
+      ]
+    },
+    {
+      "id": "goodbye",
+      "priority": 60,
+      "match_type": "exact",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "see ya",
+        "cya",
+        "later"
+      ],
+      "responses": [
+        "See you later! Remember you can also use /quit to exit the chat.",
+        "Bye for now! Type /quit whenever you're ready to close the session."
+      ]
+    }
+  ]
+}

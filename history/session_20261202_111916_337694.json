@@ -1,0 +1,58 @@
+{
+  "session_id": "20261202_111916_337694",
+  "started_at": "2026-12-02T11:19:16",
+  "user_name": "Maya",
+  "facts": {
+    "name": "Maya"
+  },
+  "turns": [
+    {
+      "timestamp": "2026-12-02T11:19:41",
+      "raw_input": "I feel lonely and disappointed",
+      "corrected_input": "I feel only and disappointed",
+      "detected_mood": "sad",
+      "intent_or_mode": "mood:sad",
+      "koko_reply": "I'm really sorry things feel heavy right now. Want to talk about what's on your mind?"
+    },
+    {
+      "timestamp": "2026-12-02T11:20:09",
+      "raw_input": "Am so happy",
+      "corrected_input": "Am so happy",
+      "detected_mood": "happy",
+      "intent_or_mode": "mood:happy",
+      "koko_reply": "That's wonderful to hear! Keep riding that positive momentum!"
+    },
+    {
+      "timestamp": "2026-12-02T11:20:35",
+      "raw_input": "why do computers need specifications",
+      "corrected_input": "why do computers need specifications",
+      "detected_mood": "curious",
+      "intent_or_mode": "mood:curious",
+      "koko_reply": "Ooh, great question! Computers follow exact instructions, so clear specifications matter."
+    },
+    {
+      "timestamp": "2026-12-02T11:20:45",
+      "raw_input": "hello",
+      "corrected_input": "hello",
+      "detected_mood": "neutral",
+      "intent_or_mode": "rule",
+      "koko_reply": "Hello! Good to see you. What's on your mind today?"
+    },
+    {
+      "timestamp": "2026-12-02T11:20:53",
+      "raw_input": "am tired",
+      "corrected_input": "am tired",
+      "detected_mood": "tired",
+      "intent_or_mode": "mood:tired",
+      "koko_reply": "It sounds like you could really use a proper rest or a quick stretch break."
+    },
+    {
+      "timestamp": "2026-12-02T11:21:03",
+      "raw_input": "whats my name",
+      "corrected_input": "what my name",
+      "detected_mood": "neutral",
+      "intent_or_mode": "trigram",
+      "koko_reply": "Python is a clean and readable language for building smart projects."
+    }
+  ]
+}

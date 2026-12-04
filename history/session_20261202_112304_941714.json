@@ -1,0 +1,99 @@
+{
+  "session_id": "20261202_112304_941714",
+  "started_at": "2026-12-02T11:23:04",
+  "user_name": "Maya",
+  "facts": {
+    "name": "Maya",
+    "favorite stuck": "BBQ"
+  },
+  "turns": [
+    {
+      "timestamp": "2026-12-02T11:23:10",
+      "raw_input": "hello",
+      "corrected_input": "hello",
+      "detected_mood": "neutral",
+      "intent_or_mode": "rule",
+      "koko_reply": "Hi! Koko here \u2014 ready to chat whenever you are."
+    },
+    {
+      "timestamp": "2026-12-02T11:23:18",
+      "raw_input": "who are you",
+      "corrected_input": "who are you",
+      "detected_mood": "neutral",
+      "intent_or_mode": "rule",
+      "koko_reply": "My name is Koko \u2014 a friendly CLI chatbot built in Python for CS 212."
+    },
+    {
+      "timestamp": "2026-12-02T11:23:25",
+      "raw_input": "tell me a joke",
+      "corrected_input": "tell me a joke",
+      "detected_mood": "neutral",
+      "intent_or_mode": "rule",
+      "koko_reply": "There are 10 kinds of people in the world: those who understand binary, and those who don't."
+    },
+    {
+      "timestamp": "2026-12-02T11:23:48",
+      "raw_input": "helo tell me about studing",
+      "corrected_input": "hello tell me about studying",
+      "detected_mood": "neutral",
+      "intent_or_mode": "rule",
+      "koko_reply": "Hi! Koko here \u2014 ready to chat whenever you are."
+    },
+    {
+      "timestamp": "2026-12-02T11:24:16",
+      "raw_input": "spell teh quick pythn",
+      "corrected_input": "spell the quick python",
+      "detected_mood": "neutral",
+      "intent_or_mode": "rule",
+      "koko_reply": "Python is awesome for clean, readable prototypes \u2014 especially when paired with small unit tests!"
+    },
+    {
+      "timestamp": "2026-12-02T11:24:38",
+      "raw_input": "my name is Maya",
+      "corrected_input": "my name is Maya",
+      "detected_mood": "neutral",
+      "intent_or_mode": "memory:name",
+      "koko_reply": "Nice to meet you, Maya! I'll remember your name."
+    },
+    {
+      "timestamp": "2026-12-02T11:24:58",
+      "raw_input": "My favorite snack is BBQ",
+      "corrected_input": "My favorite stuck is BBQ",
+      "detected_mood": "stressed",
+      "intent_or_mode": "memory:fact",
+      "koko_reply": "Got it \u2014 I'll remember that your favorite stuck is BBQ!"
+    },
+    {
+      "timestamp": "2026-12-02T11:25:19",
+      "raw_input": "what is my name",
+      "corrected_input": "what is my name",
+      "detected_mood": "neutral",
+      "intent_or_mode": "memory:recall_name",
+      "koko_reply": "Your name is Maya!"
+    },
+    {
+      "timestamp": "2026-12-02T11:25:42",
+      "raw_input": "tell me about morning walks",
+      "corrected_input": "tell me about morning walks",
+      "detected_mood": "neutral",
+      "intent_or_mode": "trigram",
+      "koko_reply": "Morning walks help clear your head before tackling a tricky problem."
+    },
+    {
+      "timestamp": "2026-12-02T11:25:57",
+      "raw_input": "i am excited and happy",
+      "corrected_input": "i am excited and happy",
+      "detected_mood": "happy",
+      "intent_or_mode": "mood:happy",
+      "koko_reply": "Love that upbeat energy! What made today go so well?"
+    },
+    {
+      "timestamp": "2026-12-02T11:26:10",
+      "raw_input": "i feel lonely",
+      "corrected_input": "i feel only",
+      "detected_mood": "neutral",
+      "intent_or_mode": "trigram",
+      "koko_reply": "Feel simple and doable."
+    }
+  ]
+}

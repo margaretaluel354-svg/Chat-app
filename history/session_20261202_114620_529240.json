@@ -1,0 +1,19 @@
+{
+  "session_id": "20261202_114620_529240",
+  "started_at": "2026-12-02T11:46:20",
+  "user_name": "Maya",
+  "facts": {
+    "name": "Maya",
+    "favorite stuck": "BBQ"
+  },
+  "turns": [
+    {
+      "timestamp": "2026-12-02T11:46:24",
+      "raw_input": "hello",
+      "corrected_input": "hello",
+      "detected_mood": "neutral",
+      "intent_or_mode": "rule",
+      "koko_reply": "Hello! Good to see you. What's on your mind today?"
+    }
+  ]
+}

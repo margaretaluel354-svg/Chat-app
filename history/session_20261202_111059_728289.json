@@ -1,0 +1,26 @@
+{
+  "session_id": "20261202_111059_728289",
+  "started_at": "2026-12-02T11:10:59",
+  "user_name": "Maya",
+  "facts": {
+    "name": "Maya"
+  },
+  "turns": [
+    {
+      "timestamp": "2026-12-02T11:11:04",
+      "raw_input": "my name is maya",
+      "corrected_input": "my name is maya",
+      "detected_mood": null,
+      "intent_or_mode": "memory:name",
+      "koko_reply": "Nice to meet you, Maya! I'll remember your name."
+    },
+    {
+      "timestamp": "2026-12-02T11:11:18",
+      "raw_input": "what is my name",
+      "corrected_input": "what is my name",
+      "detected_mood": null,
+      "intent_or_mode": "memory:recall_name",
+      "koko_reply": "Your name is Maya!"
+    }
+  ]
+}

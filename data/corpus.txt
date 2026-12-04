@@ -1,0 +1,30 @@
+Python is a clean and readable language for building smart projects.
+Python helps students turn small ideas into working programs quickly.
+Good code starts with clear thinking and simple functions.
+Every big project becomes manageable when you break it into small steps.
+Writing tests early saves hours of confusing debugging later.
+Debugging feels like solving a mystery one clue at a time.
+A calm mind spots bugs faster than a rushed keyboard.
+Reading error messages carefully usually points straight to the answer.
+CS 212 is all about combining logic, design, and persistence.
+Studying in short focused sessions works better than cramming overnight.
+Taking a five minute break can refresh your focus and spark new ideas.
+Drinking water and resting your eyes helps you think more clearly.
+Consistency beats perfection when you are learning something new.
+Every expert programmer started by writing their very first print statement.
+Curious questions lead to the best discoveries in computer science.
+Software design is easier when each module has one clear responsibility.
+Koko loves chatting about study habits, code, books, and creative ideas.
+Music can make a long coding session feel lighter and more enjoyable.
+Rainy afternoons are great for warm tea and building side projects.
+Morning walks help clear your head before tackling a tricky problem.
+Writing down your plan makes complex tasks feel simple and doable.
+Practice turns unfamiliar syntax into second nature over time.
+Good documentation helps future you remember why your code works.
+Small daily progress adds up to impressive projects by the end of the term.
+Learning new skills takes patience, curiosity, and steady effort.
+Sharing ideas with friends makes hard assignments much more fun.
+Great chatbots listen carefully and respond with helpful warmth.
+Computers follow exact instructions, so clear specifications matter.
+Sometimes stepping away from the screen reveals the bug in seconds.
+Keep experimenting, keep testing, and celebrate every working feature.

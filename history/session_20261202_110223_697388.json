@@ -1,0 +1,24 @@
+{
+  "session_id": "20261202_110223_697388",
+  "started_at": "2026-12-02T11:02:23",
+  "user_name": null,
+  "facts": {},
+  "turns": [
+    {
+      "timestamp": "2026-12-02T11:02:31",
+      "raw_input": "helo",
+      "corrected_input": "hello",
+      "detected_mood": null,
+      "intent_or_mode": "rule",
+      "koko_reply": "Hi! Koko here \u2014 ready to chat whenever you are."
+    },
+    {
+      "timestamp": "2026-12-02T11:03:03",
+      "raw_input": "tell me about studing",
+      "corrected_input": "tell me about studying",
+      "detected_mood": null,
+      "intent_or_mode": "rule",
+      "koko_reply": "CS 212 projects go much smoother one spec and test at a time \u2014 you've got this!"
+    }
+  ]
+}

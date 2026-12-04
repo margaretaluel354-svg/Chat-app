@@ -1,0 +1,35 @@
+{
+  "session_id": "20261202_123952_375093",
+  "started_at": "2026-12-02T12:39:52",
+  "user_name": "Maya",
+  "facts": {
+    "name": "Maya",
+    "favorite stuck": "BBQ"
+  },
+  "turns": [
+    {
+      "timestamp": "2026-12-02T12:40:52",
+      "raw_input": "My name is Maya",
+      "corrected_input": "My name is Maya",
+      "detected_mood": "neutral",
+      "intent_or_mode": "memory:name",
+      "koko_reply": "Nice to meet you, Maya! I'll remember your name."
+    },
+    {
+      "timestamp": "2026-12-02T12:41:27",
+      "raw_input": "What is my name",
+      "corrected_input": "What is my name",
+      "detected_mood": "neutral",
+      "intent_or_mode": "memory:recall_name",
+      "koko_reply": "Your name is Maya!"
+    },
+    {
+      "timestamp": "2026-12-02T12:45:57",
+      "raw_input": "I am feeling sad because I failed my test.",
+      "corrected_input": "I am feeling sad because I file my test.",
+      "detected_mood": "sad",
+      "intent_or_mode": "mood:sad",
+      "koko_reply": "Rough days happen to everyone \u2014 be gentle with yourself today."
+    }
+  ]
+}

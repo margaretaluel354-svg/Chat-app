@@ -1,0 +1,24 @@
+{
+  "session_id": "20261202_110748_656028",
+  "started_at": "2026-12-02T11:07:48",
+  "user_name": null,
+  "facts": {},
+  "turns": [
+    {
+      "timestamp": "2026-12-02T11:08:48",
+      "raw_input": "helo",
+      "corrected_input": "hello",
+      "detected_mood": null,
+      "intent_or_mode": "rule",
+      "koko_reply": "Hi! Koko here \u2014 ready to chat whenever you are."
+    },
+    {
+      "timestamp": "2026-12-02T11:09:35",
+      "raw_input": "tell em abot pyton",
+      "corrected_input": "tell em about python",
+      "detected_mood": null,
+      "intent_or_mode": "rule",
+      "koko_reply": "Python is awesome for clean, readable prototypes \u2014 especially when paired with small unit tests!"
+    }
+  ]
+}

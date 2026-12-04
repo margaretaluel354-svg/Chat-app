@@ -1,0 +1,26 @@
+{
+  "session_id": "20261202_111149_146094",
+  "started_at": "2026-12-02T11:11:49",
+  "user_name": "Maya",
+  "facts": {
+    "name": "Maya"
+  },
+  "turns": [
+    {
+      "timestamp": "2026-12-02T11:12:01",
+      "raw_input": "hello",
+      "corrected_input": "hello",
+      "detected_mood": null,
+      "intent_or_mode": "rule",
+      "koko_reply": "Hi! Koko here \u2014 ready to chat whenever you are."
+    },
+    {
+      "timestamp": "2026-12-02T11:12:12",
+      "raw_input": "greeting",
+      "corrected_input": "resting",
+      "detected_mood": null,
+      "intent_or_mode": "trigram",
+      "koko_reply": "Resting your eyes helps you think more clearly."
+    }
+  ]
+}
